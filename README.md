@@ -1,4 +1,4 @@
-# Student Management System — JSP + Spring Boot + Git Lab
+# Student Management System 
 
 A beginner-friendly Spring Boot MVC project using JSP, Spring JDBC (`JdbcTemplate`) and H2.
 
